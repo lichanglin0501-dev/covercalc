@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interior wall paint calculator — gallons with waste | CoverCalc</title>
+  <meta name="description" content="Calculate interior wall paint in gallons. Formula uses room L×W×H in feet, doors, windows, coats, 350 sq ft/gallon typical latex, and a 10% waste factor. Includes a 12×12 worked example.">
+  <link rel="stylesheet" href="../assets/styles.css">
+  
+  <script src="../assets/calc.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">Cover<span>Calc</span></span>
+        <span class="brand-tag">How much material do you actually need?</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="../calculators/index.html" aria-current="page">Calculators</a>
+        <a href="../guides/index.html">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+        <ul class="calc-jump" aria-label="Other calculators">
+      <li><a href="paint.html" aria-current="page">Paint</a></li>
+      <li><a href="flooring.html">Flooring</a></li>
+      <li><a href="concrete.html">Concrete</a></li>
+      <li><a href="fence.html">Fence</a></li>
+    </ul>
+<p class="kicker">Calculator · Interior latex</p>
+    <h1>Interior wall paint calculator</h1>
+    <p class="lede">Enter a room in feet. The tool subtracts doors and windows, multiplies by coats, then adds waste. Default coverage is 350 square feet per gallon of typical latex — not a universal law. Read the formula below even if you never press a button.</p>
+    <!-- ADSENSE PLACEHOLDER: in-article unit after the lede, once AdSense is approved. No ad scripts in this file. -->
+
+    <div class="calc-layout">
+      <form class="calc-panel" id="paint-form" novalidate>
+        <h2>Room inputs</h2>
+        <div class="field-row">
+          <div>
+            <label for="length">Length <span class="hint">feet</span></label>
+            <input id="length" name="length" type="number" min="0" step="0.1" value="12" inputmode="decimal">
+          </div>
+          <div>
+            <label for="width">Width <span class="hint">feet</span></label>
+            <input id="width" name="width" type="number" min="0" step="0.1" value="12" inputmode="decimal">
+          </div>
+        </div>
+        <label for="height">Ceiling height <span class="hint">feet</span></label>
+        <input id="height" name="height" type="number" min="0" step="0.1" value="8" inputmode="decimal">
+        <div class="field-row">
+          <div>
+            <label for="doors">Doors</label>
+            <input id="doors" name="doors" type="number" min="0" step="1" value="1">
+          </div>
+          <div>
+            <label for="windows">Windows</label>
+            <input id="windows" name="windows" type="number" min="0" step="1" value="1">
+          </div>
+        </div>
+        <div class="field-row">
+          <div>
+            <label for="door-area">Area per door <span class="hint">sq ft, default 21</span></label>
+            <input id="door-area" name="door-area" type="number" min="0" step="0.5" value="21">
+          </div>
+          <div>
+            <label for="window-area">Area per window <span class="hint">sq ft, default 15</span></label>
+            <input id="window-area" name="window-area" type="number" min="0" step="0.5" value="15">
+          </div>
+        </div>
+        <div class="field-row">
+          <div>
+            <label for="coats">Coats</label>
+            <input id="coats" name="coats" type="number" min="1" step="1" value="2">
+          </div>
+          <div>
+            <label for="waste">Waste <span class="hint">percent, default 10</span></label>
+            <input id="waste" name="waste" type="number" min="0" max="50" step="1" value="10">
+          </div>
+        </div>
+        <label for="coverage">Coverage <span class="hint">sq ft per gallon, typical latex 350</span></label>
+        <input id="coverage" name="coverage" type="number" min="1" step="10" value="350">
+        <label>
+          <input id="include-ceiling" name="include-ceiling" type="checkbox">
+          Include ceiling (same paint)
+        </label>
+        <div class="btn-row">
+          <button class="btn" type="submit">Calculate</button>
+          <button class="btn btn-ghost" type="button" data-copy>Copy results</button>
+        </div>
+        <div class="results" aria-live="polite">
+          <div class="kicker">Buy</div>
+          <p class="primary"><span id="r-primary">3</span> <span class="primary-unit">gallon(s)</span></p>
+          <p>Exact need: <strong id="r-gallons-exact">2.19</strong> gal after waste. Round up. The can does not sell in hundredths.</p>
+          <ul class="breakdown">
+            <li><span>Gross wall area</span> <span id="r-wall-gross">384.0 sq ft</span></li>
+            <li><span>Doors + windows</span> <span id="r-openings">36.0 sq ft</span></li>
+            <li><span>Net walls</span> <span id="r-wall-net">348.0 sq ft</span></li>
+            <li><span>Ceiling</span> <span id="r-ceiling">not included</span></li>
+            <li><span>One coat</span> <span id="r-one-coat">348.0 sq ft</span></li>
+            <li><span>After coats (no waste)</span> <span id="r-painted">696.0 sq ft</span></li>
+            <li><span>Waste add-on</span> <span id="r-waste">69.6 sq ft (10%)</span></li>
+            <li><span>Total painted area</span> <span id="r-total-area">765.6 sq ft</span></li>
+            <li><span>Without waste you would buy</span> <span id="r-no-waste">2 gal if you skip waste</span></li>
+          </ul>
+        </div>
+      </form>
+
+      <article>
+        <h2>Formula</h2>
+        <p>Treat the room as a rectangular box. The four walls are two pairs: length walls and width walls.</p>
+        <pre class="formula">Gross walls = 2 × (length + width) × height
+Net walls   = gross walls − (doors × door area) − (windows × window area)
+One coat    = net walls [+ length × width if you paint the ceiling]
+After coats = one coat × number of coats
+With waste  = after coats × (1 + waste%)
+Gallons     = with waste ÷ coverage
+Buy         = ceil(gallons)</pre>
+        <p>Units: feet for L, W, H. Square feet for openings and coverage. Gallons for the buy number. Do not mix meters into a feet form.</p>
+
+        <h2>Coverage default: 350 sq ft per gallon</h2>
+        <p>That figure is typical interior latex on a sealed, reasonably smooth wall. It is not universal. Fresh drywall drinks primer. Masonry and some “one coat” marketing lines still want two. Deep colors, especially reds and yellows, often need a gray-tinted primer plus extra finish coats. If the can says 250–400, believe the can, then derate for your surface. Coverage in the form is an input so you can match the label in your hand.</p>
+
+        <h2>Waste factor: 10% default</h2>
+        <p>Ten percent covers cut-in, roller nap that never gives the paint back, the film on the tray, and the reality that you will not scrape a gallon dry. It is enough for a smooth wall, same-family color change, two coats. It is not enough for heavy orange-peel, knockdown, new paperless drywall, or a navy wall over builder beige. Those jobs belong at 15–20%, and they may need a dedicated primer coat that this calculator treats as an extra “coat.” Read <a href="../guides/paint-waste-factor.html">why 10% isn’t always enough</a>.</p>
+
+        <h2>Openings</h2>
+        <p>A standard interior swing door is about 3 × 7 feet = 21 sq ft. A typical single window is about 3 × 5 feet = 15 sq ft. A 6-foot slider is closer to 42 sq ft. If you count a door and then also paint the door, do not subtract it. Subtract only the hole you will not coat with wall paint.</p>
+
+        <section class="example">
+          <h2>Worked example: 12 × 12 room, 8 ft ceiling</h2>
+          <p>One door (21 sq ft), one window (15 sq ft), two coats, 10% waste, 350 sq ft/gal, walls only.</p>
+          <ol>
+            <li>Gross walls = 2 × (12 + 12) × 8 = 384 sq ft.</li>
+            <li>Openings = 21 + 15 = 36 sq ft.</li>
+            <li>Net walls = 384 − 36 = 348 sq ft.</li>
+            <li>Two coats = 696 sq ft.</li>
+            <li>Plus 10% waste = 765.6 sq ft.</li>
+            <li>Gallons = 765.6 ÷ 350 = 2.19. Buy <strong>3 gallons</strong>.</li>
+          </ol>
+          <p>Skip waste and 696 ÷ 350 = 1.99, which looks like “2 gallons.” That is how people run out on the last wall. The extra gallon is insurance and touch-up, not a rounding error. For more sizes, see <a href="../guides/how-much-paint-12x12-room.html">how much paint for a 12×12 room</a>.</p>
+        </section>
+
+        <h2>Sheen notes</h2>
+        <p>Sheen does not change the area formula. It changes where you use the gallon. Flats hide patches and photograph softly. Eggshell and satin wipe better in kitchens, baths, and hallways. Semigloss on trim is a different product — do not steal wall gallons for casing unless you planned it. If you switch sheens mid-room you will see a flashing line in afternoon light. Buy the sheen for the room, then buy the quantity from this calculator.</p>
+
+        <h2>Common mistakes</h2>
+        <ul>
+          <li>Using floor area (12 × 12 = 144) as if it were wall paint. Walls are the perimeter times height.</li>
+          <li>Forgetting the second coat, then wondering why the old color ghosts through.</li>
+          <li>Skipping primer on new drywall or a stain, then blaming the finish coat.</li>
+          <li>Counting a door you still intend to paint with wall paint.</li>
+          <li>Mixing meters and feet. Measure once, in feet, on this page.</li>
+        </ul>
+        <p>More of those traps: <a href="../guides/common-estimating-mistakes.html">common estimating mistakes</a>. Measuring help: <a href="../guides/measure-a-room.html">how to measure a room</a>.</p>
+
+        <p class="disclaimer">This is a quantity estimate for interior walls. It is not a specification, a color match, or a lead-paint protocol. Check the can, the surface, and local rules on older homes.</p>
+
+        <p>Other tools: <a href="flooring.html">flooring</a> · <a href="concrete.html">slab volume</a> · <a href="fence.html">fence panels</a></p>
+      </article>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <nav aria-label="Footer"><a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../guides/index.html">Guides</a></nav>
+      <p class="fine">CoverCalc is an independent calculator site. Not affiliated with any retailer.</p>
+      <p class="fine">Estimates only. Not a substitute for a licensed contractor, engineer, or manufacturer instructions.</p>
+    </div>
+  </footer>
+</body>
+</html>

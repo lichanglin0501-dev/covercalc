@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoverCalc — material quantity calculators for paint, floors, concrete, fence</title>
+  <meta name="description" content="Free paint, flooring, concrete, and fence quantity calculators with stated waste factors, formulas, and worked examples for US homeowners and small contractors.">
+  <link rel="stylesheet" href="assets/styles.css">
+  
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Cover<span>Calc</span></span>
+        <span class="brand-tag">How much material do you actually need?</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="calculators/index.html">Calculators</a>
+        <a href="guides/index.html">Guides</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <!-- ADSENSE PLACEHOLDER: After approval, insert a leaderboard/in-article unit here. No ad scripts ship with this site. -->
+    <div class="hero">
+      <div>
+        <p class="stamp">Field notes, not fluff</p>
+        <h1>How much material do you actually need?</h1>
+        <p class="lede">CoverCalc is a small set of quantity calculators for paint, flooring, concrete slabs, and fence runs — plus the waste-factor math most “instant gallon” widgets skip.</p>
+        <p>Every tool page states the formula, the default waste factor, and a worked example with real numbers. You can read the answer before you touch a single input.</p>
+        <p><a class="btn" href="calculators/paint.html">Open the paint calculator</a></p>
+      </div>
+      <aside class="ticket">
+        <h2>How to use a CoverCalc tool</h2>
+        <ol>
+          <li>Read the formula and the waste note. Those two lines are the job.</li>
+          <li>Measure in feet (thickness in inches for slabs). Do not mix units.</li>
+          <li>Enter the room or run. Results update as you type.</li>
+          <li>Buy the rounded-up quantity. Leftover is cheaper than a mid-job store run.</li>
+        </ol>
+      </aside>
+    </div>
+
+    <h2>The four tools</h2>
+    <div class="tools">
+      <a class="tool-card" href="calculators/paint.html">
+        <h3>Interior wall paint</h3>
+        <p>Wall area minus doors and windows, times coats, plus waste. Default 350 sq ft per gallon of latex.</p>
+        <span class="unit">Gallons · 10% waste default</span>
+      </a>
+      <a class="tool-card" href="calculators/flooring.html">
+        <h3>Flooring coverage</h3>
+        <p>Room area plus product-specific waste. Laminate, vinyl, hardwood, tile, and a diagonal bump.</p>
+        <span class="unit">Square feet · 8–15% waste</span>
+      </a>
+      <a class="tool-card" href="calculators/concrete.html">
+        <h3>Slab volume</h3>
+        <p>Length × width × thickness, converted to cubic yards and 80-lb bags. Estimating only — not structural design.</p>
+        <span class="unit">Cubic yards · bags</span>
+      </a>
+      <a class="tool-card" href="calculators/fence.html">
+        <h3>Fence panels and posts</h3>
+        <p>Run length, panel width, post spacing, and gates. Counts the extra post a gate actually eats.</p>
+        <span class="unit">Panels · posts</span>
+      </a>
+    </div>
+
+    <div class="prose">
+      <h2>Why the waste factor is the whole game</h2>
+      <p>A 12 × 12 room is not “one gallon of paint.” It is wall area, minus openings, times coats, plus the extra you lose to texture, cut-in, and the can that never empties clean. Skip waste and you buy short. Pad it blindly and you fund a shelf of half-used gallons.</p>
+      <p>CoverCalc publishes the waste number on every tool: 10% for typical interior latex, 8–10% for click-lock planks, 10–15% for tile, 10% for a simple slab, and a spare post plus hardware for a fence. Those are starting points, not law. Orange-peel walls, a herringbone floor, or a dark color over builder beige will eat more. The <a href="guides/paint-waste-factor.html">paint waste guide</a> and the <a href="guides/flooring-waste-factor.html">flooring waste guide</a> explain when to bump the slider.</p>
+
+      <h2>What this site is (and is not)</h2>
+      <p>This is a measuring and estimating desk for homeowners and small contractors in the United States. It is not a product catalog. It is not affiliated with a big-box store. It will not stamp an engineering drawing. If your slab carries a vehicle, if your fence sits on a property line, or if your paint job is a historic interior, hire the person who carries the license.</p>
+      <p>Formulas live in plain English on each calculator page so you can check the math with a pencil. JavaScript only runs the same arithmetic in the browser. Nothing is sent to a server to “get a result.”</p>
+
+      <h2>Start with a guide if the room is messy</h2>
+      <p>If you have not measured yet, read <a href="guides/measure-a-room.html">how to measure a room without fancy tools</a>. If you keep coming up a gallon short, read <a href="guides/common-estimating-mistakes.html">common estimating mistakes</a>. High-intent paint search? <a href="guides/how-much-paint-12x12-room.html">How much paint for a 12×12 room</a> has a size table you can scan in ten seconds.</p>
+      <p><a href="guides/index.html">All guides →</a></p>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <nav aria-label="Footer"><a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="contact.html">Contact</a>
+        <a href="guides/index.html">Guides</a>
+        <a href="sitemap.xml">Sitemap</a></nav>
+      <p class="fine">CoverCalc is an independent calculator site. Not affiliated with any retailer.</p>
+      <p class="fine">Estimates only. Not a substitute for a licensed contractor, engineer, or manufacturer instructions.</p>
+    </div>
+  </footer>
+</body>
+</html>

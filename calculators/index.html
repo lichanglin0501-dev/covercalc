@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantity calculators — paint, flooring, concrete, fence | CoverCalc</title>
+  <meta name="description" content="Four CoverCalc tools: interior paint gallons, flooring square feet, slab cubic yards and bags, fence panels and posts. Each page prints the formula, waste factor, and a worked example.">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">Cover<span>Calc</span></span>
+        <span class="brand-tag">How much material do you actually need?</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="../calculators/index.html" aria-current="page">Calculators</a>
+        <a href="../guides/index.html">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <p class="kicker">Calculators</p>
+    <h1>Four quantity tools, each with the formula on the page</h1>
+    <p class="lede">Pick a material. Every calculator is also an article: formula, units, default waste, common mistakes, and a worked example with numbers. You can read a buy number without touching the form. JavaScript only repeats that arithmetic as you type.</p>
+    <!-- ADSENSE PLACEHOLDER: after lede. No live ads. -->
+    <div class="tools">
+      <a class="tool-card" href="paint.html">
+        <h2>Interior wall paint</h2>
+        <p>2 × (L + W) × H, minus doors and windows, times coats, plus 10% waste. Coverage default 350 sq ft/gallon of typical latex. 12×12×8 example buys 3 gallons.</p>
+        <span class="unit">Gallons</span>
+      </a>
+      <a class="tool-card" href="flooring.html">
+        <h2>Flooring</h2>
+        <p>L × W plus product waste: vinyl ~8%, laminate ~10%, tile 10–15%, extra 5% on a diagonal. Optional box coverage to round cartons up.</p>
+        <span class="unit">Square feet · boxes</span>
+      </a>
+      <a class="tool-card" href="concrete.html">
+        <h2>Concrete slab</h2>
+        <p>L × W × (inches ÷ 12) ÷ 27 for cubic yards. 10% waste. 80-lb bags at 0.60 cu ft. 10×10×4 in example: ~1.36 cu yd or 62 bags. Not engineering.</p>
+        <span class="unit">Cubic yards · bags</span>
+      </a>
+      <a class="tool-card" href="fence.html">
+        <h2>Fence panels and posts</h2>
+        <p>Panels from run minus gates. Posts = ceil(run ÷ spacing) + 1, plus a post per gate and a spare. 64 ft with a 4 ft gate: 8 panels, 11 posts.</p>
+        <span class="unit">Panels · posts</span>
+      </a>
+    </div>
+    <article class="prose">
+      <h2>Read the waste line before you trust the total</h2>
+      <p>A default is a starting point. Orange-peel paint, herringbone tile, a lumpy subgrade, or a windy fence line all want more material than a smooth rectangle. If you do not know which percent to type, open the matching guide from the <a href="../guides/index.html">guides hub</a>, then come back and move the waste slider.</p>
+      <p>Units: feet for length and width. Inches for slab thickness. Square feet, gallons, cubic yards, bags, panels, and posts on the way out. Mixing meters into these forms is one of the <a href="../guides/common-estimating-mistakes.html">classic misses</a>.</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <nav aria-label="Footer">
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../guides/index.html">Guides</a>
+      </nav>
+      <p class="fine">CoverCalc is an independent calculator site. Not affiliated with any retailer.</p>
+      <p class="fine">Estimates only. Not a substitute for a licensed contractor, engineer, or manufacturer instructions.</p>
+    </div>
+  </footer>
+</body>
+</html>
