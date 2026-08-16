@@ -90,7 +90,65 @@ GIT_COMMITTER_EMAIL='lichanglin0501@gmail.com'
 
 ---
 
-## 5. 域名接到 Vercel（用户买好之后）
+## 5. 持续更新文章
+
+这是长期内容运营，不是一次性写完。后续 agent 按这个节奏做，不要等用户每次催。
+
+### 节奏
+
+- 正常：每周 **1–2 篇** 新教程（900–1300 词），质量优先。
+- 有 Search Console 数据后：每周 **1 篇新文 + 1 篇改旧文**（补例题、补内链、按实际查询改标题）。
+- 不要一天发 5 篇以上。AdSense 和 Google 都把短时间大量近重复页面当 scaled content。
+- 用户如果说「先停更新」，立刻停，不要自己加更。
+
+### 每轮怎么选题（先选再写）
+
+1. 打开 `guides/` 列出已有 slug，**禁止重写已有题目**。
+2. 只做四个垂直：油漆、地板、混凝土、围栏。不要写理财、VPN、泛家居资讯。
+3. 优先「带数字的用量问题」，因为能接到现有计算器，也更好排：
+   - 油漆：房间尺寸表、天花板、门框踢脚线、深色盖浅色、新石膏板、外墙（注明覆盖率不同）
+   - 地板：盒数、房间不规则、楼梯、地砖对角、underlayment
+   - 混凝土： shed pad、人行道厚度、袋装 vs 搅拌车临界点
+   - 围栏：坡地、转角柱、大门柱、100/150/200 英尺
+4. 标题用用户会搜的英文，例如 `How many 80-lb bags for a 10x10 slab`，不要 `Ultimate Guide to Concrete 2026`。
+5. 写之前在正文里准备 **一组具体尺寸**（长宽高、损耗%、覆盖率），全文只用这一组，算完要自洽。
+
+### 已有文章（不要再写一遍）
+
+paint-waste-factor, how-much-paint-12x12-room, how-much-paint-for-a-ceiling, primer-and-second-coat, flooring-waste-factor, how-many-boxes-of-flooring, tile-vs-plank-waste, concrete-bags-vs-truck, concrete-slab-bags-for-shed, fence-post-spacing, how-many-fence-panels-for-100-feet, measure-a-room, common-estimating-mistakes。
+
+### 单篇发布清单
+
+按第 4 节做完 HTML 后：
+
+1. 推 `main`，等 Vercel。
+2. 生产环境打开新页，检查计算器链接、例题数字、邮箱页脚。
+3. 告诉用户新 URL（生产主机 + `/guides/<slug>.html`）。
+4. 若用户已接 Search Console：提醒他用 URL 检查提交该页。sitemap 已含新 URL 即可，不必每次重交整张图。
+5. 在本 SOP 的「已有文章」列表末尾补上新 slug，避免下一任 agent 重复写。
+
+### 改旧文（比硬写新文更重要）
+
+出现这些情况就改旧文，不要再开一篇近重复：
+
+- Search Console 里有展示但 CTR 低：改 title/description，不要改 URL。
+- 有人搜了近似词但点到不相关页：在旧文顶部加 2–3 句澄清并内链。
+- 公式和计算器不一致：以计算器为准改文章。
+
+改旧文同样推 `main`。不要改文件名/URL，否则外链和收录会断。
+
+### 用户一句话怎么响应
+
+| 用户说 | 做 |
+| --- | --- |
+| 持续更新 / 按 SOP 更新 | 按本节选 1 个缺口题目，写 1 篇，推送，回报 URL |
+| 本周更新 | 同上，只做 1 篇，除非用户明确要两篇 |
+| 暂停更新 | 不写新文 |
+| 把某篇改一下 | 只改该 URL，不新建 |
+
+---
+
+## 6. 域名接到 Vercel（用户买好之后）
 
 用户自己在 Spaceship 等注册商付款。agent 不要用公网隧道代替域名。
 
@@ -109,7 +167,7 @@ AdSense 申请 URL 必须是用户自己的标准域名，不要用 `*.vercel.ap
 
 ---
 
-## 6. 收录（用户可自己点，agent 可指导）
+## 7. 收录（用户可自己点，agent 可指导）
 
 站内 SEO 已做：独立标题描述、canonical、OG、JSON-LD、robots、sitemap、内链。站外需要账号验证，agent 不能代替用户完成 Google 登录。
 
@@ -124,7 +182,7 @@ AdSense 申请 URL 必须是用户自己的标准域名，不要用 `*.vercel.ap
 
 ---
 
-## 7. 何时申请 AdSense
+## 8. 何时申请 AdSense
 
 同时满足再申请：
 
@@ -143,7 +201,7 @@ AdSense 申请 URL 必须是用户自己的标准域名，不要用 `*.vercel.ap
 
 ---
 
-## 8. 验收清单（每次改动后）
+## 9. 验收清单（每次改动后）
 
 - [ ] 计算器输入仍能算出结果，公式没被改乱
 - [ ] 全站没有 `covercalc.example`
@@ -154,7 +212,7 @@ AdSense 申请 URL 必须是用户自己的标准域名，不要用 `*.vercel.ap
 
 ---
 
-## 9. 禁止事项
+## 10. 禁止事项
 
 - 重写视觉或迁移到 React/Next（无必要）
 - 批量生成 AI 薄页、标签页、doorway
@@ -166,12 +224,13 @@ AdSense 申请 URL 必须是用户自己的标准域名，不要用 `*.vercel.ap
 
 ---
 
-## 10. 用户可能说的下一句话 → 做什么
+## 11. 用户可能说的下一句话 → 做什么
 
 | 用户说 | Agent 做 |
 | --- | --- |
-| 域名买好了 xxx | 按第 5 节接到 Vercel 并替换主机名 |
-| 再写几篇 | 按第 4 节加高意向教程并推送 |
+| 域名买好了 xxx | 按第 6 节接到 Vercel 并替换主机名 |
+| 再写几篇 / 持续更新 | 按第 5 节选题，按第 4 节写 1 篇并推送 |
+| 本周更新 | 只发 1 篇，按第 5 节 |
 | 帮我交收录 | 给出 Search Console / Bing 链接和 sitemap URL，需要的话准备 HTML 验证文件 |
-| 申请 AdSense | 先跑第 7 节清单，缺什么补什么，再指导申请 |
+| 申请 AdSense | 先跑第 8 节清单，缺什么补什么，再指导申请 |
 | 改文案/改公式 | 小改后推 main，核对计算器 |
