@@ -1,5 +1,4 @@
-# CoverCalc — static site. Replace the Sitemap URL with your real domain before submitting to Search Console.
 User-agent: *
 Allow: /
 
-Sitemap: https://covercalc.example/sitemap.xml
+Sitemap: https://covercalc-seven.vercel.app/sitemap.xml

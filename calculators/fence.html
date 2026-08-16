@@ -5,9 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fence panel and post calculator | CoverCalc</title>
   <meta name="description" content="Count fence panels and posts from run length, panel width, post spacing, and gates. Includes extras for waste. Worked 64-foot example with one 4-foot gate.">
+  <link rel="canonical" href="https://covercalc-seven.vercel.app/calculators/fence.html">
+  <meta property="og:title" content="Fence panel and post calculator | CoverCalc">
+  <meta property="og:description" content="Count fence panels and posts from run length, panel width, post spacing, and gates. Includes extras for waste. Worked 64-foot example with one 4-foot gate.">
+  <meta property="og:url" content="https://covercalc-seven.vercel.app/calculators/fence.html">
+  <meta property="og:type" content="website">
   <link rel="stylesheet" href="../assets/styles.css">
   
   <script src="../assets/calc.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Count fence panels and posts for a 64-foot run",
+  "description": "Count panels from run length minus gates, then posts from spacing plus extras for a gate and a spare.",
+  "url": "https://covercalc-seven.vercel.app/calculators/fence.html",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Subtract the gate",
+      "text": "Gate footage = 4 ft. Panel run = 64 − 4 = 60 ft."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Count panels",
+      "text": "Panels = 60 ÷ 8 = 7.5. Round up to 8 panels."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Count line posts",
+      "text": "Line posts = ceil(64 ÷ 8) + 1 = 8 + 1 = 9."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Add gate and spare posts",
+      "text": "Gate extra = 1. Spare = 1. Posts to buy = 9 + 1 + 1 = 11 posts."
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -134,6 +170,7 @@ Posts to buy   = line posts + 1 per gate + spare posts</pre>
         <a href="../privacy.html">Privacy</a>
         <a href="../contact.html">Contact</a>
         <a href="../guides/index.html">Guides</a></nav>
+      <p class="fine">Contact: <a href="mailto:lichanglin0501@gmail.com">lichanglin0501@gmail.com</a></p>
       <p class="fine">CoverCalc is an independent calculator site. Not affiliated with any retailer.</p>
       <p class="fine">Estimates only. Not a substitute for a licensed contractor, engineer, or manufacturer instructions.</p>
     </div>

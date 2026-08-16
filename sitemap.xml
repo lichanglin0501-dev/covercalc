@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://covercalc.example/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://covercalc.example/about.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://covercalc.example/privacy.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://covercalc.example/contact.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://covercalc.example/calculators/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://covercalc.example/calculators/paint.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://covercalc.example/calculators/flooring.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://covercalc.example/calculators/concrete.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://covercalc.example/calculators/fence.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://covercalc.example/guides/index.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://covercalc.example/guides/paint-waste-factor.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://covercalc.example/guides/how-much-paint-12x12-room.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://covercalc.example/guides/flooring-waste-factor.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://covercalc.example/guides/concrete-bags-vs-truck.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://covercalc.example/guides/fence-post-spacing.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://covercalc.example/guides/measure-a-room.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://covercalc.example/guides/common-estimating-mistakes.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/about.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/privacy.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/contact.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/calculators/index.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/calculators/paint.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/calculators/flooring.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/calculators/concrete.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/calculators/fence.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/guides/index.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/guides/paint-waste-factor.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/guides/how-much-paint-12x12-room.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/guides/flooring-waste-factor.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/guides/concrete-bags-vs-truck.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/guides/fence-post-spacing.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/guides/measure-a-room.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://covercalc-seven.vercel.app/guides/common-estimating-mistakes.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

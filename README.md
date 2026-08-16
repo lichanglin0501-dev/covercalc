@@ -22,31 +22,29 @@ You can also open `index.html` directly in a browser (`file://`). Relative links
 
 ## AdSense
 
-Google AdSense requires a **custom domain** on a site that is actually serving on the public internet. Do not submit `covercalc.example`, `localhost`, or a raw IP if the program asks for a real domain you own.
+Google AdSense requires a site that is actually serving on the public internet. Do not submit `localhost` or a raw IP if the program asks for a real domain you own.
 
 Before you apply:
 
 1. Put this folder on a host (any static host is enough).
-2. Point a domain you own at it (replace every `covercalc.example` below).
+2. The live host for this project is `https://covercalc-seven.vercel.app`.
 3. Keep About, Privacy, and Contact linked in the footer.
 4. Insert real ad units only after approval, in the HTML comments marked `ADSENSE PLACEHOLDER`. This project ships **no** ad scripts and **no** fake ads.
 
-## Placeholders to replace
+## Live host and contact
 
-| What | Current value |
+| What | Value |
 | --- | --- |
-| Public domain in `robots.txt` and `sitemap.xml` | `https://covercalc.example` |
-| Contact email | `contact@covercalc.example` |
+| Public host in `robots.txt` and `sitemap.xml` | `https://covercalc-seven.vercel.app` |
+| Contact email | `lichanglin0501@gmail.com` |
 | Privacy policy contact | same email |
-
-Search the tree for `covercalc.example` after you have a real domain.
 
 ## What’s on the site
 
 - `/` — homepage
 - `/about.html` — audience, waste-factor methodology, estimating disclaimer
 - `/privacy.html` — static-site privacy policy (local math, future cookies, Google partner-sites link)
-- `/contact.html` — `mailto:` form
+- `/contact.html` — visible mailto `lichanglin0501@gmail.com`
 - `/calculators/index.html` — hub for the four tools
 - `/calculators/paint.html` — interior walls, 350 sq ft/gal typical latex, 10% waste
 - `/calculators/flooring.html` — laminate / vinyl / hardwood / tile waste

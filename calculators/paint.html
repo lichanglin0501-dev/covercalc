@@ -5,9 +5,50 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Interior wall paint calculator — gallons with waste | CoverCalc</title>
   <meta name="description" content="Calculate interior wall paint in gallons. Formula uses room L×W×H in feet, doors, windows, coats, 350 sq ft/gallon typical latex, and a 10% waste factor. Includes a 12×12 worked example.">
+  <link rel="canonical" href="https://covercalc-seven.vercel.app/calculators/paint.html">
+  <meta property="og:title" content="Interior wall paint calculator — gallons with waste | CoverCalc">
+  <meta property="og:description" content="Calculate interior wall paint in gallons. Formula uses room L×W×H in feet, doors, windows, coats, 350 sq ft/gallon typical latex, and a 10% waste factor. Includes a 12×12 worked example.">
+  <meta property="og:url" content="https://covercalc-seven.vercel.app/calculators/paint.html">
+  <meta property="og:type" content="website">
   <link rel="stylesheet" href="../assets/styles.css">
   
   <script src="../assets/calc.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Estimate interior wall paint for a 12×12 room",
+  "description": "Calculate gallons from wall area, doors, windows, coats, 350 sq ft per gallon of typical latex, and a 10% waste factor.",
+  "url": "https://covercalc-seven.vercel.app/calculators/paint.html",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Find gross wall area",
+      "text": "Gross walls = 2 × (12 + 12) × 8 = 384 sq ft."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Subtract openings",
+      "text": "One door (21 sq ft) plus one window (15 sq ft) is 36 sq ft. Net walls = 384 − 36 = 348 sq ft."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Apply coats",
+      "text": "Two coats = 696 sq ft."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Add waste",
+      "text": "Plus 10% waste = 765.6 sq ft."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Convert to gallons and round up",
+      "text": "Gallons = 765.6 ÷ 350 = 2.19. Buy 3 gallons."
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -173,6 +214,7 @@ Buy         = ceil(gallons)</pre>
         <a href="../privacy.html">Privacy</a>
         <a href="../contact.html">Contact</a>
         <a href="../guides/index.html">Guides</a></nav>
+      <p class="fine">Contact: <a href="mailto:lichanglin0501@gmail.com">lichanglin0501@gmail.com</a></p>
       <p class="fine">CoverCalc is an independent calculator site. Not affiliated with any retailer.</p>
       <p class="fine">Estimates only. Not a substitute for a licensed contractor, engineer, or manufacturer instructions.</p>
     </div>

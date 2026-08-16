@@ -5,9 +5,40 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Flooring calculator — laminate, vinyl, hardwood, tile waste | CoverCalc</title>
   <meta name="description" content="Calculate flooring square footage with product-specific waste: laminate 10%, vinyl 8%, hardwood 10%, tile 10–15%, plus extra for diagonal layouts. Worked 12×15 example.">
+  <link rel="canonical" href="https://covercalc-seven.vercel.app/calculators/flooring.html">
+  <meta property="og:title" content="Flooring calculator — laminate, vinyl, hardwood, tile waste | CoverCalc">
+  <meta property="og:description" content="Calculate flooring square footage with product-specific waste: laminate 10%, vinyl 8%, hardwood 10%, tile 10–15%, plus extra for diagonal layouts. Worked 12×15 example.">
+  <meta property="og:url" content="https://covercalc-seven.vercel.app/calculators/flooring.html">
+  <meta property="og:type" content="website">
   <link rel="stylesheet" href="../assets/styles.css">
   
   <script src="../assets/calc.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Estimate laminate flooring for a 12×15 room",
+  "description": "Room length times width plus product-specific waste. Straight-lay laminate default is 10%.",
+  "url": "https://covercalc-seven.vercel.app/calculators/flooring.html",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Find net area",
+      "text": "Net = 12 × 15 = 180 sq ft."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Add product waste",
+      "text": "Waste = 180 × 0.10 = 18 sq ft. Buy area = 198 sq ft."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Round up to boxes",
+      "text": "Boxes = 198 ÷ 20.5 = 9.66. Buy 10 boxes (205 sq ft on the pallet)."
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -153,6 +184,7 @@ Boxes        = ceil(buy area ÷ coverage per box)</pre>
         <a href="../privacy.html">Privacy</a>
         <a href="../contact.html">Contact</a>
         <a href="../guides/index.html">Guides</a></nav>
+      <p class="fine">Contact: <a href="mailto:lichanglin0501@gmail.com">lichanglin0501@gmail.com</a></p>
       <p class="fine">CoverCalc is an independent calculator site. Not affiliated with any retailer.</p>
       <p class="fine">Estimates only. Not a substitute for a licensed contractor, engineer, or manufacturer instructions.</p>
     </div>
