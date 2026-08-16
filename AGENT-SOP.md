@@ -1,0 +1,177 @@
+# CoverCalc 后续 Agent SOP
+
+把本文完整交给后续 agent。先读完再动手。站点已经存在，不要重做、不要换栈、不要另开仓库。
+
+操作者：changlin li（GitHub `lichanglin0501-dev`，联系邮箱 `lichanglin0501@gmail.com`）。与用户沟通用简体中文。
+
+---
+
+## 1. 项目现状（2026-08-16）
+
+| 项 | 值 |
+| --- | --- |
+| 仓库 | https://github.com/lichanglin0501-dev/covercalc |
+| 生产地址 | https://covercalc-seven.vercel.app |
+| 主机 | Vercel Hobby，连 GitHub `main`，推送即部署 |
+| 技术 | 纯静态 HTML/CSS/JS，无框架、无构建 |
+| 定位 | 英文、面向美国屋主和小承包商的用量计算器 + 教程 |
+| 变现 | Google AdSense（尚未申请，页面里没有广告代码） |
+| 联系邮箱 | lichanglin0501@gmail.com（也是 GitHub 登录邮箱） |
+| 自定义域名 | 用户自己买，agent 不要代付。计划用便宜后缀（如 covercalc.xyz），不要坚持 .com |
+
+公开页面 23 个：首页 1、About/Privacy/Contact 3、计算器 5（总览+油漆/地板/混凝土/围栏）、教程 14（总览+13 篇）。
+
+计算器公式（不要改数字除非有实测依据）：
+
+- 油漆默认 350 sq ft / gallon 乳胶漆，损耗默认 10%
+- 地板按品类损耗（laminate 8–10%，tile 10–15%，斜铺另加）
+- 混凝土输出立方码和 80-lb 袋，注明不是结构出图
+- 围栏按板宽、柱距、门洞计板和柱
+
+---
+
+## 2. 目标与原则
+
+1. 让站点能被 Google 收录，并达到 AdSense 审核能过的内容/政策页质量。
+2. 流量目标是美国/海外英文访客。不要做简体中文大陆站，Google 广告在大陆不稳定。
+3. 每篇教程必须让人不用点计算器也能看懂：公式、默认损耗、带数字的例题。
+4. 禁止薄内容、批量 AI 列表、工具站空壳。Google 对 scaled content abuse 和 “Valuable Inventory: No Content” 会拒 AdSense。
+5. 未获 AdSense 批准前，不要插入真实广告代码。占位注释 `ADSENSE PLACEHOLDER` 可以留着。
+
+---
+
+## 3. 日常改站流程
+
+1. 在仓库里改文件（或用户本机 clone 后改）。
+2. 提交并 `git push origin main`。
+3. 等 Vercel 自动部署（一两分钟）。
+4. 打开 https://covercalc-seven.vercel.app 对应页面确认。
+5. 自定义域名接好后，改完还要更新 canonical / OG / JSON-LD / sitemap.xml / robots.txt 里的主机名。
+
+提交信息用英文短句说明为什么，例如：`Add guide for exterior paint coverage.`
+
+作者邮箱用 `lichanglin0501@gmail.com`。不要改全局 git config。可用环境变量：
+
+```bash
+GIT_AUTHOR_NAME='lichanglin0501-dev'
+GIT_AUTHOR_EMAIL='lichanglin0501@gmail.com'
+GIT_COMMITTER_NAME='lichanglin0501-dev'
+GIT_COMMITTER_EMAIL='lichanglin0501@gmail.com'
+```
+
+不要 `git clone` 到无关机器凑合看。已有仓库就在上面改。
+
+---
+
+## 4. 新增一篇教程
+
+文件放 `guides/<slug>.html`。复制现有一篇教程的头尾（nav、footer、CSS/JS 路径），不要换视觉风格。
+
+每页必须有：
+
+- `lang="en"`
+- 独立 `<title>` 和 meta description
+- canonical + OG，主机用当时的生产域名
+- 一个 `h1`
+- 页脚 `lichanglin0501@gmail.com` + independent-site 声明
+- 正文约 900–1300 英文词，含公式和完整例题
+- 链到对应计算器
+- JSON-LD（HowTo 或 FAQPage），内容必须来自正文，禁止假评分、假评论
+- 美国英语，不要翻译腔
+
+然后：
+
+1. `guides/index.html` 加卡片
+2. 相关计算器页加 related 链接
+3. 首页若有教程列表则加上
+4. `sitemap.xml` 加一条 `<loc>`
+
+不要为了凑数量一天灌 20 篇空文。优先高意向查询：how much paint for X, how many boxes, bags vs truck, fence panels for N feet。
+
+---
+
+## 5. 域名接到 Vercel（用户买好之后）
+
+用户自己在 Spaceship 等注册商付款。agent 不要用公网隧道代替域名。
+
+买好后：
+
+1. 在 Vercel 项目 CoverCalc → Settings → Domains 添加域名
+2. 按 Vercel 提示在注册商加 DNS（通常是 A/CNAME 或 nameserver）
+3. HTTPS 自动即可
+4. 全站替换生产主机：
+   - 现在：`https://covercalc-seven.vercel.app`
+   - 换成：`https://<用户的域名>`
+   - 涉及：所有 HTML 的 canonical/OG/JSON-LD、`sitemap.xml`、`robots.txt`、`README.md`、本 SOP 的表格
+5. 推 `main`，确认新域名能打开且证书正常
+
+AdSense 申请 URL 必须是用户自己的标准域名，不要用 `*.vercel.app` / `*.github.io`。
+
+---
+
+## 6. 收录（用户可自己点，agent 可指导）
+
+站内 SEO 已做：独立标题描述、canonical、OG、JSON-LD、robots、sitemap、内链。站外需要账号验证，agent 不能代替用户完成 Google 登录。
+
+让用户做：
+
+1. [Google Search Console](https://search.google.com/search-console)  
+   用 `lichanglin0501@gmail.com` 登录。先加 URL 前缀（有域名后改成域名属性更好）。验证后 Sitemaps 提交：  
+   `https://<生产主机>/sitemap.xml`
+2. [Bing Webmaster Tools](https://www.bing.com/webmasters)  
+   可从 Search Console 导入。sitemap 同样提交。
+3. Google 已关闭旧 ping。IndexNow 只对 Bing/Yandex 等有效，对 Google 无效。不要买外链、不要群发目录。GitHub 仓库本身算一条正常链接。
+
+---
+
+## 7. 何时申请 AdSense
+
+同时满足再申请：
+
+- 自定义域名已解析、HTTPS 正常
+- About / Privacy / Contact 可从页脚点到，Privacy 含尚未投放但将来投放时的 Google 广告/cookie 说明，并链到 https://policies.google.com/technologies/partner-sites
+- 每篇工具页离开计算器仍可读（公式+例题）
+- 不要在审核前插入广告 JS
+- 申请账号国家填中国（用户在国内），收款走电汇或 Hyperwallet，不要填假地址
+
+入口：https://www.google.com/adsense  
+站点 URL 填自定义域名根，不要带子路径。
+
+若被拒 “low value content” / “no content”：加真正能教东西的教程，不要加空博客。工具站常见失败是只有输入框、教程是清单凑数。
+
+批准后：把 publisher id 填进 `ADSENSE PLACEHOLDER`，遵守广告对内容比例，不要把广告放进无内容屏。
+
+---
+
+## 8. 验收清单（每次改动后）
+
+- [ ] 计算器输入仍能算出结果，公式没被改乱
+- [ ] 全站没有 `covercalc.example`
+- [ ] 联系邮箱仍是 `lichanglin0501@gmail.com`
+- [ ] 新页已进 sitemap
+- [ ] 生产 URL 能打开新页
+- [ ] 没有误加 AdSense 脚本（批准前）
+
+---
+
+## 9. 禁止事项
+
+- 重写视觉或迁移到 React/Next（无必要）
+- 批量生成 AI 薄页、标签页、doorway
+- 伪造公司名、电话、街道地址、作者履历
+- 把站点做成简体中文大陆流量站再接 AdSense
+- 购买外链、点击、流量
+- 在对话里让用户粘贴密码或支付卡；域名付款用户自己在注册商完成
+- 对 main 做破坏性 force push
+
+---
+
+## 10. 用户可能说的下一句话 → 做什么
+
+| 用户说 | Agent 做 |
+| --- | --- |
+| 域名买好了 xxx | 按第 5 节接到 Vercel 并替换主机名 |
+| 再写几篇 | 按第 4 节加高意向教程并推送 |
+| 帮我交收录 | 给出 Search Console / Bing 链接和 sitemap URL，需要的话准备 HTML 验证文件 |
+| 申请 AdSense | 先跑第 7 节清单，缺什么补什么，再指导申请 |
+| 改文案/改公式 | 小改后推 main，核对计算器 |

@@ -54,6 +54,10 @@ Before you apply:
 
 JavaScript only runs the same formulas printed on each calculator page. Inputs stay in the browser. No accounts, no analytics in these files.
 
+## Agent SOP
+
+后续 agent 按 [AGENT-SOP.md](./AGENT-SOP.md) 执行：更新内容、接域名、收录、申请 AdSense。不要重做站点。
+
 ## License / affiliation
 
 CoverCalc is an independent calculator site. Not affiliated with any retailer.
