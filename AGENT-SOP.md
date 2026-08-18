@@ -90,7 +90,75 @@ GIT_COMMITTER_EMAIL='lichanglin0501@gmail.com'
 
 ---
 
-## 5. 持续更新文章
+## 5. 选题搜索 SOP
+
+没有付费关键词工具也可以搜。先搜「有没有人会这样问」，再决定写不写。不要编造搜索量。
+
+### 用什么搜
+
+分两个阶段：
+
+**A. 还没有 Search Console 数据（现在）**
+
+用 Google **美国结果**，不要用国内百度，也不要开翻译页当需求。
+
+1. 打开 https://www.google.com  ，搜索设置地区为 United States，语言 English。
+2. 种子词（每次只搜一类）：
+   - paint: `how much paint for`, `paint calculator`, `gallons of paint 12x12`, `paint coverage 350`
+   - flooring: `how many boxes of flooring`, `flooring waste factor`, `laminate vs tile waste`
+   - concrete: `80 lb bags for slab`, `concrete calculator cubic yards`, `shed pad concrete`
+   - fence: `how many fence panels for 100 feet`, `fence post spacing 6 or 8`
+3. 看四块免费信号，全部记下来（原句，不要改写）：
+   - 搜索框 **自动补全**（停在词中间等它出建议）
+   - 结果页的 **People Also Ask**
+   - 页底 **Related searches**
+   - 前 10 条里别人标题怎么写（学问法，不要抄正文）
+4. 可选：同一词再搜一遍，加上 `calculator` 或房间尺寸（`10x10`, `12x12`, `8x10 shed`）。带尺寸的问法优先写。
+
+**B. 有 Search Console 之后（更准）**
+
+1. https://search.google.com/search-console → 效果 → 查询。
+2. 国家筛 United States。点「查询」看真实问法。
+3. 优先：有展示、几乎没页面占住的词（有 impression、点击少或没有对应 URL）。
+4. 有点击但 CTR 低的：改旧文标题，不要新开一篇重复页。
+5. Search Console 只告诉你「写什么」，数字仍以计算器为准。
+
+不要用：百度指数、国内 5118、买来的 Ahrefs 账号、随机「2026 最高 RPM 关键词」列表。那些和这个站的美国用量查询对不上。
+
+### 一条问法能不能写
+
+必须同时满足，否则丢掉：
+
+1. **能接到现有四个计算器之一**。接到不了就不要写（例如「最好的油漆品牌 2026」）。
+2. **能写出一组具体尺寸并算完**。没有数字的资讯稿不要写。
+3. **`guides/` 里没有同一问法**。近重复（只是尺寸从 12x12 换成 12x13）也不要新开，去改旧文加一张尺寸表。
+4. **意图是估算用量**，不是购物比价站、不是 DIY 人生鸡汤。
+5. 标题像人会打进 Google 的句子：`How much paint for a 10x12 bedroom`，不要 `The Complete Painting Bible`。
+
+### 一次搜索的产出（交给写作）
+
+搜完只留下 **1 个** 题目再写（本周 1–2 篇就搜 1–2 次，不要一次囤 30 个）。写给下一篇用的便条：
+
+```
+query: How many 80-lb bags for a 10x10x4 slab
+calculator: /calculators/concrete.html
+example: 10 ft x 10 ft x 4 in, 10% waste
+PAA to answer in-page: (贴原句)
+not writing because duplicate?: no
+```
+
+然后按第 4 节成文，按第 6 节发布。
+
+### 搜索时禁止
+
+- 为了「覆盖长尾」用 AI 生成 50 个问法再批量写页
+- 把竞品计算器的文案搬过来
+- 用中文搜索中文问法再翻译成英文当美国需求
+- 编造月搜索量数字写进文章或 SOP 记录
+
+---
+
+## 6. 持续更新文章
 
 这是长期内容运营，不是一次性写完。后续 agent 按这个节奏做，不要等用户每次催。
 
@@ -141,14 +209,14 @@ paint-waste-factor, how-much-paint-12x12-room, how-much-paint-for-a-ceiling, pri
 
 | 用户说 | 做 |
 | --- | --- |
-| 持续更新 / 按 SOP 更新 | 按本节选 1 个缺口题目，写 1 篇，推送，回报 URL |
+| 持续更新 / 按 SOP 更新 | 按第 5 节搜 1 个问法，按第 4 节写，回报 URL |
 | 本周更新 | 同上，只做 1 篇，除非用户明确要两篇 |
 | 暂停更新 | 不写新文 |
 | 把某篇改一下 | 只改该 URL，不新建 |
 
 ---
 
-## 6. 域名接到 Vercel（用户买好之后）
+## 7. 域名接到 Vercel（用户买好之后）
 
 用户自己在 Spaceship 等注册商付款。agent 不要用公网隧道代替域名。
 
@@ -167,7 +235,7 @@ AdSense 申请 URL 必须是用户自己的标准域名，不要用 `*.vercel.ap
 
 ---
 
-## 7. 收录（用户可自己点，agent 可指导）
+## 8. 收录（用户可自己点，agent 可指导）
 
 站内 SEO 已做：独立标题描述、canonical、OG、JSON-LD、robots、sitemap、内链。站外需要账号验证，agent 不能代替用户完成 Google 登录。
 
@@ -182,7 +250,7 @@ AdSense 申请 URL 必须是用户自己的标准域名，不要用 `*.vercel.ap
 
 ---
 
-## 8. 何时申请 AdSense
+## 9. 何时申请 AdSense
 
 同时满足再申请：
 
@@ -201,7 +269,7 @@ AdSense 申请 URL 必须是用户自己的标准域名，不要用 `*.vercel.ap
 
 ---
 
-## 9. 验收清单（每次改动后）
+## 10. 验收清单（每次改动后）
 
 - [ ] 计算器输入仍能算出结果，公式没被改乱
 - [ ] 全站没有 `covercalc.example`
@@ -212,7 +280,7 @@ AdSense 申请 URL 必须是用户自己的标准域名，不要用 `*.vercel.ap
 
 ---
 
-## 10. 禁止事项
+## 11. 禁止事项
 
 - 重写视觉或迁移到 React/Next（无必要）
 - 批量生成 AI 薄页、标签页、doorway
@@ -224,13 +292,14 @@ AdSense 申请 URL 必须是用户自己的标准域名，不要用 `*.vercel.ap
 
 ---
 
-## 11. 用户可能说的下一句话 → 做什么
+## 12. 用户可能说的下一句话 → 做什么
 
 | 用户说 | Agent 做 |
 | --- | --- |
-| 域名买好了 xxx | 按第 6 节接到 Vercel 并替换主机名 |
-| 再写几篇 / 持续更新 | 按第 5 节选题，按第 4 节写 1 篇并推送 |
-| 本周更新 | 只发 1 篇，按第 5 节 |
+| 域名买好了 xxx | 按第 7 节接到 Vercel 并替换主机名 |
+| 再写几篇 / 持续更新 | 按第 5 节搜索选题，按第 4 节写，按第 6 节发布 |
+| 本周更新 | 只发 1 篇：第 5 节搜索 + 第 4 节写 |
 | 帮我交收录 | 给出 Search Console / Bing 链接和 sitemap URL，需要的话准备 HTML 验证文件 |
-| 申请 AdSense | 先跑第 8 节清单，缺什么补什么，再指导申请 |
+| 申请 AdSense | 先跑第 9 节清单，缺什么补什么，再指导申请 |
+| 怎么搜索 / 选题 SOP | 按第 5 节做一轮美国 Google 搜索，交出 1 条便条，不要编搜索量 |
 | 改文案/改公式 | 小改后推 main，核对计算器 |
